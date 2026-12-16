@@ -22,8 +22,10 @@ To Write a program to demonstrate chaining of streams (BufferedReader on top of 
 
 ## PROGRAM:
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+```
+Developed by: HARSHUL SL
+RegisterNumber:  212224230090
+```
 
 
 ## SOURCE CODE:
